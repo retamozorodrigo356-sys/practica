@@ -22,17 +22,17 @@ CONSTANTES
   ?>*/
 
   
-
-
+/*
+operadores
 
 $precio = 20;
 $cantidad = 3;
 $impuesto = 5;
 
-/* MULTIPLICACIÓN */
+MULTIPLICACIÓN 
 $subtotal = $precio * $cantidad;
 
-/* SUMA */
+ SUMA 
 $total = $subtotal + $impuesto;
 
 echo "Precio: " . $precio . PHP_EOL;
@@ -41,4 +41,4 @@ echo "Subtotal: " . $subtotal . PHP_EOL;
 echo "Impuesto: " . $impuesto . PHP_EOL;
 echo "Total: " . $total . PHP_EOL;
 
-?>
+?>*/
